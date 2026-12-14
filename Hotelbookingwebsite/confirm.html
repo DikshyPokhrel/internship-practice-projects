@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Confirm Booking</title>
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+<body>
+  <div class="confirm-container">
+    <h2 class="confirm-heading">Confirm Your Booking</h2>
+
+    <div id="hotel-info" class="hotel-info-summary">
+</div>
+
+
+    <form id="confirm-form" class="hotel-form">
+  <label for="first-name">First Name</label>
+  <input type="text" id="first-name" name="first-name" required placeholder="Enter your first name" />
+
+  <label for="last-name">Last Name</label>
+  <input type="text" id="last-name" name="last-name" required placeholder="Enter your last name" />
+
+  <label for="nationality">Nationality</label>
+  <input type="text" id="nationality" name="nationality" required placeholder="Enter your nationality" />
+
+  <label for="email">Email Address</label>
+  <input type="email" id="email" name="email" required placeholder="Enter your email" />
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number" pattern="[0-9]{10}" />
+
+  <label for="payment-method">Payment Method</label>
+  <select id="payment-method" name="payment-method" required>
+    <option value="">Select Payment Method</option>
+    <option value="credit-card">Credit Card</option>
+    <option value="debit-card">Debit Card</option>
+    <option value="paypal">Paypal</option>
+    <option value="upi">UPI</option>
+  </select>
+
+   <label for="checkin-time">Check-in Time</label>
+  <input
+    type="time"
+    id="checkin-time"
+    name="checkin-time"
+    required
+    value="14:00"
+    step="1800"
+  />
+
+  <label>Free Pickup</label>
+<div class="pickup-radio-group">
+  <label>
+    <input type="radio" name="free-pickup" value="yes" checked />
+    Yes please!
+  </label>
+  <label>
+    <input type="radio" name="free-pickup" value="no" />
+    No Thank you
+  </label>
+</div>
+
+
+  <label for="special-request">Special Request</label>
+  <textarea id="special-request" name="special-request" rows="3" placeholder="Let us know your preferences or needs..."></textarea>
+
+  <div class="booking-summary">
+    <div id="booking-summary-text" class="summary-text"></div>
+    <button id="pay-now-btn" type="submit" class="pay-now-small">Pay Now</button>
+  </div>
+
+  <p id="payment-message" class="form-message"></p>
+</form>
+
+  </div>
+
+  <script src="hotel.js"></script>
+</body>
+</html>

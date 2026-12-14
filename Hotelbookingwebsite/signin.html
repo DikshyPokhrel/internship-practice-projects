@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="login-section">
+      <h2>Sign In</h2>
+      <div class="social-icons">
+  <a href="https://www.facebook.com/login.php" target="_blank" rel="noopener noreferrer" class="social-btn facebook">f</a>
+  <a href="https://accounts.google.com/signin" target="_blank" rel="noopener noreferrer" class="social-btn google">G+</a>
+  <a href="https://www.linkedin.com/login" target="_blank" rel="noopener noreferrer" class="social-btn linkedin">in</a>
+</div>
+      <input id="email" type="email" placeholder="mickeymouse@gmail.com" required />
+      <input id="password" type="password" placeholder="Password" required />
+      <div id="form-message" class="form-message"></div>
+      <div class="forgot" onclick="goToForgot()">Forgot your password?</div>
+      <button class="login-btn" onclick="signIn()">SIGN IN</button>
+    </div>
+
+    <div class="signup-section">
+      <h2>Hello, Friend!</h2>
+      <p>Step in, dream big, and grow with us. Your story starts here.</p>
+      <button onclick="goToSignup()">SIGN UP</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

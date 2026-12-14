@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="login-section">
+      <h2>Welcome Back!</h2>
+      <p>If you already have an account, sign in here.</p>
+      <button onclick="goToSignin()">SIGN IN</button>
+    </div>
+
+    <div class="signup-section">
+      <h2>Create Account</h2>
+
+      <div class="social-icons">
+  <a href="https://www.facebook.com/login.php" target="_blank" rel="noopener noreferrer" class="social-btn facebook">f</a>
+  <a href="https://accounts.google.com/signin" target="_blank" rel="noopener noreferrer" class="social-btn google">G+</a>
+  <a href="https://www.linkedin.com/login" target="_blank" rel="noopener noreferrer" class="social-btn linkedin">in</a>
+</div>
+
+      <p>or use your email for registration</p>
+
+      <input type="text" id="first-name" placeholder="Mickey" required />
+      <input type="text" id="last-name" placeholder="Mouse" required />
+      <input type="email" id="signup-email" placeholder="mickeymouse@gmail.com" required />
+      <input type="password" id="signup-password" placeholder="Password" required />
+
+      <div id="form-message" class="form-message"></div>
+
+      <button class="login-btn" onclick="register()">SIGN UP</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

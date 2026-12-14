@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotels Easy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="hotel.css">
+</head>
+<body>
+
+  <div class="book-now-top">
+    <a href="#" onclick="openModal()">Book Now</a>
+  </div>
+
+  <div class="slider">
+  <div class="slide active">
+    <div class="slide-img" style="background-image: url('images/sliderimg-1.jpg');"></div>
+    <div class="slide-content">
+      <h1>Book Your Perfect Stay</h1>
+      <p>Find the comfort of home with curated hotels that match your needs and your style.</p>
+      <div class="book-line" onclick="openModal()">B O O K &nbsp; N O W &nbsp; &#8594;</div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-img" style="background-image: url('images/sliderimg-2.jpg');"></div>
+    <div class="slide-content">
+      <h1>Explore Top Destinations</h1>
+      <p>From mountains to beaches, we cover it all. Book with confidence and ease.</p>
+      <div class="book-line" onclick="openModal()">B O O K &nbsp; N O W &nbsp; &#8594;</div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-img" style="background-image: url('images/sliderimg-3.jpg');"></div>
+    <div class="slide-content">
+      <h1>Deals You Can’t Miss</h1>
+      <p>Find special discounts and limited-time offers tailored just for you.</p>
+      <div class="book-line" onclick="openModal()">B O O K &nbsp; N O W &nbsp; &#8594;</div>
+    </div>
+  </div>
+
+    <div class="arrow left" onclick="prevSlide()">&#10094;</div>
+    <div class="arrow right" onclick="nextSlide()">&#10095;</div>
+  </div>
+
+  <section class="about-us">
+    <div class="about-wrapper">
+      <div class="about-img">
+        <img src="images/left.jpg" alt="Deal Image Left">
+      </div>
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>Hotels Easy is your trusted travel companion. We simplify the hotel booking process by offering a curated selection of hotels that match your preferences, budget, and style. Whether it’s a business trip or a family vacation, we’re here to help you find the perfect place to stay.</p>
+      </div>
+      <div class="about-img">
+        <img src="images/right.jpg" alt="Deal Image Right">
+      </div>
+    </div>
+  </section>
+
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 class="search-heading">Search Hotels</h2>
+      <form id="hotel-search-form" novalidate>
+        <div class="form-group">
+          <label for="destination">Destination</label>
+          <select id="destination" name="destination" required>
+            <option value="">Select Destination</option>
+            <option value="kathmandu">Kathmandu</option>
+            <option value="nyc">New York City</option>
+            <option value="delhi">Delhi</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="room-type">Room Type</label>
+          <select id="room-type" name="room-type" required>
+            <option value="">Select Room Type</option>
+            <option value="standard">Standard</option>
+            <option value="deluxe">Deluxe</option>
+            <option value="suite">Suite</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="checkin-date">Check-in Date</label>
+          <input type="date" id="checkin-date" name="checkin-date" required />
+        </div>
+
+        <div class="form-group">
+          <label for="checkout-date">Check-out Date</label>
+          <input type="date" id="checkout-date" name="checkout-date" required />
+        </div>
+
+        <div class="form-group">
+          <label for="people">Number of People</label>
+          <input type="number" id="people" name="people" min="1" placeholder="Enter number of people" required />
+        </div>
+
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="hotel.js"></script>
+</body>
+</html>
